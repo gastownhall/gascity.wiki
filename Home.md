@@ -1,10 +1,10 @@
 # Gas City
 
-> **Composable orchestration infrastructure for multi-agent coding workflows.**
+> **features, schedule, quality: pick 3**
 
 [![Stars](https://img.shields.io/github/stars/gastownhall/gascity?style=flat-square)](https://github.com/gastownhall/gascity/stargazers) [![Forks](https://img.shields.io/github/forks/gastownhall/gascity?style=flat-square)](https://github.com/gastownhall/gascity/network/members) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/gastownhall/gascity/blob/main/LICENSE)
 
-Gas City is an orchestration-builder SDK for multi-agent systems. It extracts the reusable infrastructure from Gas Town into a configurable toolkit — with runtime providers, work routing, formulas, orders, health patrol, and a declarative city configuration — so you can scale your coding agents as far as your machine will take you.
+Gas City is platform for building software factories.
 
 ---
 
@@ -28,12 +28,6 @@ brew install gastownhall/gascity/gascity
 gc init ~/my-city
 cd ~/my-city
 gc start
-```
-
-Or build from source (requires `make` and Go 1.25+):
-
-```sh
-make install
 ```
 
 See the full [Installation Guide](https://github.com/gastownhall/gascity/blob/main/docs/getting-started/installation.md) and [Quickstart](https://github.com/gastownhall/gascity/blob/main/docs/getting-started/quickstart.md) for details.
