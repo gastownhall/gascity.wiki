@@ -73,7 +73,7 @@ make check
 make test-integration
 ```
 
-Issues, feature requests, and discussion all welcome — 275 open issues and counting. Check out [Discussions](https://github.com/gastownhall/gascity/discussions) to connect with the community.
+Issues, feature requests, and discussion all welcome — 275 open issues and counting. Check out [Discord](https://discord.gg/xHpUGUzZp2) to connect with the community.
 
 ---
 
